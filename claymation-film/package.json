@@ -1,0 +1,18 @@
+{
+  "name": "claymation-film",
+  "private": true,
+  "version": "1.0.0",
+  "description": "15-second claymation stop-motion short film rendered with Remotion",
+  "scripts": {
+    "audio": "node scripts/make-audio.mjs",
+    "render": "remotion render src/index.ts ClayFilm out/claymation-short-film.mp4"
+  },
+  "dependencies": {
+    "@fontsource/noto-nastaliq-urdu": "5.3.1",
+    "@remotion/cli": "4.0.550",
+    "@sparticuz/chromium": "158.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.550"
+  }
+}
